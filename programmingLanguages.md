@@ -12,6 +12,6 @@
 # What I learned:
 - HTML
 - CSS
-- Python
+- [Python](programmingLanguages-python)
 
 

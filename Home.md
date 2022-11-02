@@ -3,6 +3,6 @@
 Here's [Towers High school](https://www.towershs.dekalb.k12.ga.us/) website!
 
 ### Navigation
-* [Programming Languages](programmingLannguages)
+* [Programming Languages](programmingLanguages)
 * [What I want to learn from IST](wantlearn)
 * [My Plans after High School](planAfterHS)
